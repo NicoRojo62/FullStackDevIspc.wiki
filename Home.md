@@ -1,9 +1,21 @@
 # Modelo de administración de bienes raices
 ## Integrantes
-*
+
+| Integrante Nº | Nombre y Apellido | Correo | Usuario de GitHub | Rol |
+| --- | --- | --- | --- | --- |
+1 | Rojo Nicolás | nicolas.rojo.62@gmail.com | [@NicoRojo62](https://github.com/NicoRojo62) | Scrum Master
+2 | Rojas Marcelo | chelolmesec@gmail.com | [@PsicoDevil](https://github.com/PsicoDevil) | Desarrollador |
+3 | Sarapura Carolina | sar.caros06@gmail.com | [@carosara](https://github.com/carosara) | Desarrollador |
+4 | Figuerero Marianella | marianellaamicone@gmail.com | [@Marianella93](https://github.com/Marianella93) | Desarrollador |	
+5 | Jimenez José | joseemanueljimenez@gmail.com | [@soapmanu](https://github.com/soapmanu) | Desarrollador |
+6 | Lanfranco Valentin | vale.lanf@gmail.com | [@ValeLan](https://github.com/ValeLan) | Desarrollador |
+7 | Díaz Córdoba Facundo Manuel | facudiaz1738@hotmail.com | [@facumd](https://github.com/facumd) | Desarrollador |
+8 | Beltramone Francisco | Franbeltramone@gmail.com | [@Franbelt1](https://github.com/Franbelt1) | Desarrollador |
+9 | Montenegro Viviana | vivy.montenegro@gmail.com | [@vmgith](https://github.com/vmgith) | Desarrollador |
+10 | Tkaczuk María Paula | pautk7.6@gmail.com | [@Pautk](https://github.com/Pautk) | Desarrollador |
 
 ## Tutor
-* Mainero Alejandro
+* [Mainero Alejandro Luis](https://www.linkedin.com/in/alejandromainero/?originalSubdomain=ar)
 
 
 ## Meetings
@@ -12,8 +24,8 @@
 * [2:-Meet-del-Domingo-18-9-2022----17-hs](https://github.com/NicoRojo62/FullStackDevIspc/wiki/2:-Meet-del-Domingo-18-9-2022----17-hs)
 ### Sprint 1
 
-## Documentacion
-### Site Map
+## Documentación
+### Mapa de Sitio / *Site Map*
 ![WhatsApp Image 2022-09-25 at 14 09 26](https://user-images.githubusercontent.com/108037184/193472157-ac7ba3ed-b680-4f03-94e5-50f7dec7f3c0.jpeg)
 ![WhatsApp Image 2022-09-25 at 14 09 25](https://user-images.githubusercontent.com/108037184/193472159-2bae550a-47f5-4d0f-93b4-6840afc3ab21.jpeg)
 
