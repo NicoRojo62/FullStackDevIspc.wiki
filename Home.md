@@ -31,4 +31,14 @@
 
 ## Base de Datos
 ### Modelo Entidad-Relación
+<details><summary>E/R v0.0 (Borrador)</summary><p>
+
 ![Modelo E/R v0.0](https://user-images.githubusercontent.com/95236196/194602572-6ba84809-2dd3-487b-a42e-2b1a8a1eb192.png)
+
+</p></details>
+
+<details><summary>E/R v0.1</summary><p>
+
+>Insertar Aquí
+
+</p></details>
