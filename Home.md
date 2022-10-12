@@ -23,7 +23,6 @@
 * [1:-Meet-del-Domingo-11-9-2022----11-hs](https://github.com/NicoRojo62/FullStackDevIspc/wiki/1:-Meet-del-Domingo-11-9-2022----11-hs)
 * [2:-Meet-del-Domingo-18-9-2022----17-hs](https://github.com/NicoRojo62/FullStackDevIspc/wiki/2:-Meet-del-Domingo-18-9-2022----17-hs)
 ### Sprint 1
-
 ## Documentación
 ### Mapa de Sitio / *Site Map*
 ![WhatsApp Image 2022-09-25 at 14 09 26](https://user-images.githubusercontent.com/108037184/193472157-ac7ba3ed-b680-4f03-94e5-50f7dec7f3c0.jpeg)
@@ -37,8 +36,6 @@
 
 </p></details>
 
-<details><summary>E/R v0.1</summary><p>
+### Modelo E/R - Administración de Bienes Raíces v1.0
 
->Insertar Aquí
-
-</p></details>
+![Modelo E-R v 1 0](https://user-images.githubusercontent.com/95236196/195468703-113c6092-fd9d-48b2-9431-3c50f07627ae.png)
