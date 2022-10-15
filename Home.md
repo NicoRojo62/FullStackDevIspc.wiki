@@ -45,4 +45,6 @@
 ![Login Registro MVC](https://user-images.githubusercontent.com/32307945/195972654-324914b4-543f-487e-87c8-bc96c9e0ec94.png)
 ### Admin Panel
 ![Admin_Panel MVC](https://user-images.githubusercontent.com/32307945/195974574-016ed2cd-b9f4-48f2-b12f-55f1bd5a8f83.png)
+### User Panel
+![User_Panel MVC](https://user-images.githubusercontent.com/32307945/195975550-1d9bcc1d-d9a1-4c94-bd54-d4d0348ffad9.png)
 
