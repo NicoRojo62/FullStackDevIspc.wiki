@@ -11,7 +11,7 @@
 6 | Lanfranco Valentin | vale.lanf@gmail.com | [@ValeLan](https://github.com/ValeLan) | Desarrollador |
 7 | Díaz Córdoba Facundo Manuel | facudiaz1738@hotmail.com | [@facumd](https://github.com/facumd) | Desarrollador |
 8 | Beltramone Francisco | Franbeltramone@gmail.com | [@Franbelt1](https://github.com/Franbelt1) | Desarrollador |
-9 | Montenegro Viviana | vivy.montenegro@gmail.com | [@vmgith](https://github.com/vmgith) | Desarrollador |
+9 | Montenegro Alicia Viviana | vivy.montenegro@gmail.com | [@vmgith](https://github.com/vmgith) | Desarrollador |
 10 | Tkaczuk María Paula | pautk7.6@gmail.com | [@Pautk](https://github.com/Pautk) | Desarrollador |
 
 ## Tutor
