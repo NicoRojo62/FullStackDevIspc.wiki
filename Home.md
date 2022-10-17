@@ -47,6 +47,18 @@
 
 ![Modelo E-R v2 0](https://user-images.githubusercontent.com/95236196/196090686-66d7b4be-487b-49ee-8c27-2efb8f1ca952.png)
 
+### Modelo Relacional
+
+<details><summary>Modelo Relacional v0.0 (Borrador)</summary><p>
+
+![image](https://user-images.githubusercontent.com/95236196/196196743-71ca91e0-02fb-4343-930e-3dc5015c9544.png)
+
+</p></details>
+
+### Modelo Relacional - Administración de Bienes Raíces v1.0
+
+> ~~Pegar link de imagen aqui y borrar esta linea~~
+
 ## Abstracción y Modularización en MVC
 ### Login y Registro
 ![Login Registro MVC](https://user-images.githubusercontent.com/32307945/195972654-324914b4-543f-487e-87c8-bc96c9e0ec94.png)
