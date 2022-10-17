@@ -31,15 +31,22 @@
 
 ## Base de Datos
 ### Modelo Entidad-Relación
-<details><summary>E/R v0.0 (Borrador)</summary><p>
+<details><summary>Modelo E/R v0.0 (Borrador)</summary><p>
 
 ![Modelo E/R v0.0](https://user-images.githubusercontent.com/95236196/194602572-6ba84809-2dd3-487b-a42e-2b1a8a1eb192.png)
 
 </p></details>
 
-### Modelo E/R - Administración de Bienes Raíces v1.0
+<details><summary>Modelo E/R v1.0</summary><p>
 
 ![Modelo E-R v 1 0](https://user-images.githubusercontent.com/95236196/195468703-113c6092-fd9d-48b2-9431-3c50f07627ae.png)
+
+</p></details>
+
+### Modelo E/R - Administración de Bienes Raíces v2.0
+
+![Modelo E-R v2 0](https://user-images.githubusercontent.com/95236196/196090686-66d7b4be-487b-49ee-8c27-2efb8f1ca952.png)
+
 ## Abstracción y Modularización en MVC
 ### Login y Registro
 ![Login Registro MVC](https://user-images.githubusercontent.com/32307945/195972654-324914b4-543f-487e-87c8-bc96c9e0ec94.png)
