@@ -3,3 +3,4 @@
 * [2:-Meet-del-Domingo-18-9-2022----17-hs](https://github.com/NicoRojo62/FullStackDevIspc/wiki/2:-Meet-del-Domingo-18-9-2022----17-hs)
 ### Sprint 1
 [Sprint Planning 11/10/2022](https://github.com/NicoRojo62/FullStackDevIspc/wiki/Meet-:-Sprint-Planning--11-10-2022)
+[Issues #00 - Sabado 16/10/2022](https://github.com/NicoRojo62/FullStackDevIspc/wiki/Issues-%2300---Resoluci%C3%B3n)
