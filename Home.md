@@ -54,7 +54,7 @@
 
 ### Modelo E/R - Administración de Bienes Raíces v3.0 Final
 
-![Modelo E-R v3 0](https://user-images.githubusercontent.com/95236196/196772438-713c4537-9fcf-4c0c-9580-8d20546b9208.png)
+![Modelo E-R v3 0](https://user-images.githubusercontent.com/95236196/196773752-08b91420-c09c-48d7-9bd0-1eb42877a9d3.png)
 
 ### Modelo Relacional
 
@@ -65,6 +65,7 @@
 </p></details>
 
 ### Modelo Relacional - Administración de Bienes Raíces v1.0
+
 ![image](https://user-images.githubusercontent.com/95236196/196195379-049cd7f7-bf03-4cb5-a3e5-8af93a02827e.png)
 
 ## Abstracción y Modularización en MVC
