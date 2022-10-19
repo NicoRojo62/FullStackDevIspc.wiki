@@ -52,9 +52,15 @@
 
 </p></details>
 
-### Modelo E/R - Administración de Bienes Raíces v3.0 Final
+<details><summary>Modelo E/R v3.0</summary><p>
 
 ![Modelo E-R v3 0](https://user-images.githubusercontent.com/95236196/196784007-8974b02e-2b9c-433f-9978-6713a4baf453.png)
+
+</p></details>
+
+### Modelo E/R - Administración de Bienes Raíces v3.1 Final
+
+![Modelo E-R v3 1](https://user-images.githubusercontent.com/95236196/196810250-ab343d69-6648-4fe7-841d-89464230a99e.png)
 
 ### Modelo Relacional
 
@@ -64,9 +70,15 @@
 
 </p></details>
 
-### Modelo Relacional - Administración de Bienes Raíces v1.0
+<details><summary>Modelo Relacional v1.0</summary><p>
 
 ![image](https://user-images.githubusercontent.com/95236196/196195379-049cd7f7-bf03-4cb5-a3e5-8af93a02827e.png)
+
+</p></details>
+
+### Modelo Relacional - Administración de Bienes Raíces v2.0 Normalizado
+
+![Modelo Relacional v2 0 Normalizado](https://user-images.githubusercontent.com/95236196/196810763-64575ac1-dc48-4019-90f7-5ecc8521b4b6.png)
 
 ## Abstracción y Modularización en MVC
 ### Login y Registro
