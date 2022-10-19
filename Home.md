@@ -57,7 +57,7 @@
 </p></details>
 
 ### Modelo Relacional - Administración de Bienes Raíces v1.0
-(https://user-images.githubusercontent.com/95236196/196195379-049cd7f7-bf03-4cb5-a3e5-8af93a02827e.png)
+![image](https://user-images.githubusercontent.com/95236196/196195379-049cd7f7-bf03-4cb5-a3e5-8af93a02827e.png)
 
 ## Abstracción y Modularización en MVC
 ### Login y Registro
