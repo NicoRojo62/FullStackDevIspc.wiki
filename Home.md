@@ -54,7 +54,7 @@
 
 ### Modelo E/R - Administración de Bienes Raíces v3.0 Final
 
-![Modelo E-R v3 0](https://user-images.githubusercontent.com/95236196/196773752-08b91420-c09c-48d7-9bd0-1eb42877a9d3.png)
+![Modelo E-R v3 0](https://user-images.githubusercontent.com/95236196/196784007-8974b02e-2b9c-433f-9978-6713a4baf453.png)
 
 ### Modelo Relacional
 
