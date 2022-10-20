@@ -20,10 +20,11 @@
 
 ## Meetings
 ### Sprint 0
-* [1:-Meet-del-Domingo-11-9-2022----11-hs](https://github.com/NicoRojo62/FullStackDevIspc/wiki/1:-Meet-del-Domingo-11-9-2022----11-hs)
-* [2:-Meet-del-Domingo-18-9-2022----17-hs](https://github.com/NicoRojo62/FullStackDevIspc/wiki/2:-Meet-del-Domingo-18-9-2022----17-hs)
+* [1 - Sprint Planning Meeting:-Meet-del-Domingo-11-9-2022----11-hs](https://github.com/NicoRojo62/FullStackDevIspc/wiki/1:-Meet-del-Domingo-11-9-2022----11-hs)
+* [2 - Daily Scrum Meeting:-Meet-del-Domingo-18-9-2022----17-hs](https://github.com/NicoRojo62/FullStackDevIspc/wiki/2:-Meet-del-Domingo-18-9-2022----17-hs)
 ### Sprint 1
-* [Meet : Sprint Planning 11 10 2022](https://github.com/NicoRojo62/FullStackDevIspc/wiki/Meet-:-Sprint-Planning--11-10-2022)
+* [1 - Sprint Planning Meeting:-Meet-del-Martes-11-10-2022----10-hs](https://github.com/NicoRojo62/FullStackDevIspc/wiki/Meet-:-Sprint-Planning--11-10-2022)
+> * [2 - Sprint Retrospective Meeting:-Meet-del-Sabado-15-10-2022----23-hs](Falta agregar a la documentación)
 ## Documentación
 ### Mapa de Sitio / *Site Map*
 ![WhatsApp Image 2022-09-25 at 14 09 26](https://user-images.githubusercontent.com/108037184/193472157-ac7ba3ed-b680-4f03-94e5-50f7dec7f3c0.jpeg)
