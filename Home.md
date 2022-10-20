@@ -80,6 +80,10 @@
 
 ![Modelo Relacional v2 0 Normalizado](https://user-images.githubusercontent.com/95236196/196856301-e5f22305-79cd-4e64-bbd7-cad96a716d92.png)
 
+## Diagrama de Clases - Administración de Bienes Raíces - Primer Borrador
+
+![Diagrama de Clases - Borrador](https://user-images.githubusercontent.com/95236196/197001618-6fdfd5e4-b6b8-489e-842c-60da4f3cc684.png)
+
 ## Abstracción y Modularización en MVC
 ### Login y Registro
 ![Login Registro MVC](https://user-images.githubusercontent.com/32307945/195972654-324914b4-543f-487e-87c8-bc96c9e0ec94.png)
