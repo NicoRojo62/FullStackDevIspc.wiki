@@ -78,7 +78,7 @@
 
 ### Modelo Relacional - Administración de Bienes Raíces v2.0 Normalizado
 
-![Modelo Relacional v2 0 Normalizado](https://user-images.githubusercontent.com/95236196/196848032-bbece51e-d449-476e-9799-f4ed0de5a9dd.png)
+![Modelo Relacional v2 0 Normalizado](https://user-images.githubusercontent.com/95236196/196856301-e5f22305-79cd-4e64-bbd7-cad96a716d92.png)
 
 ## Abstracción y Modularización en MVC
 ### Login y Registro
